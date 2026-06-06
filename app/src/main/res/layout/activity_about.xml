@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_primary"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <!-- App Icon / Avatar -->
+        <ImageView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/aqilaiman"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- App Name -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⚡ Electricity Bill Estimator"
+            android:textColor="@color/accent"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Version 1.0"
+            android:textColor="@color/text_secondary"
+            android:textSize="13sp"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Divider -->
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="@color/divider" android:layout_marginBottom="20dp"/>
+
+        <!-- Developer Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_result"
+            android:padding="16dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="👨‍💻 Developer Information"
+                android:textColor="@color/text_primary"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Full Name:" android:textColor="@color/text_secondary" android:textSize="12sp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Aqil Aiman Bin Zamri"
+                android:textColor="@color/text_primary" android:textStyle="bold"
+                android:textSize="16sp" android:layout_marginBottom="10dp"/>
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Student ID:" android:textColor="@color/text_secondary" android:textSize="12sp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="2025168745"
+                android:textColor="@color/text_primary" android:textStyle="bold"
+                android:textSize="15sp" android:layout_marginBottom="10dp"/>
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Class:" android:textColor="@color/text_secondary" android:textSize="12sp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="CDC2515C"
+                android:textColor="@color/text_primary" android:textStyle="bold"
+                android:textSize="15sp" android:layout_marginBottom="10dp"/>
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Course:" android:textColor="@color/text_secondary" android:textSize="12sp"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="ICT602 – MOBILE TECHNOLOGY AND DEVELOPMENT"
+                android:textColor="@color/text_primary" android:textStyle="bold"
+                android:textSize="15sp" android:layout_marginBottom="10dp"/>
+
+
+        </LinearLayout>
+
+        <!-- How to use card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_info"
+            android:padding="16dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📖 How to Use This App"
+                android:textColor="@color/info_text"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/info_text"
+                android:textSize="13sp"
+                android:lineSpacingExtra="4dp"
+                android:text="1️⃣  Select a month from the dropdown spinner.\n\n2️⃣  Drag the SeekBar slider to set your electricity usage (1–1000 kWh).\n\n3️⃣  Choose your rebate percentage using the radio buttons (0%–5%).\n\n4️⃣  Tap ⚡ CALCULATE BILL to compute your charges instantly.\n\n5️⃣  Review Total Charges and Final Cost shown on screen.\n\n6️⃣  Tap 💾 SAVE TO DATABASE to store the record.\n\n7️⃣  Tap 📋 VIEW BILL HISTORY to see all saved records.\n\n8️⃣  Tap any record in the list to view full details, edit, or delete it."/>
+        </LinearLayout>
+
+        <!-- GitHub URL -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🌐 Application Website / GitHub:"
+            android:textColor="@color/text_primary"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/tvGithubUrl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="https://github.com/2025168745"
+            android:textColor="@color/accent"
+            android:textSize="14sp"
+            android:textStyle="bold|italic"
+            android:layout_marginBottom="24dp"
+            android:clickable="true"
+            android:focusable="true"/>
+
+    </LinearLayout>
+</ScrollView>
